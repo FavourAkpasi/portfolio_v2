@@ -100,6 +100,12 @@ the client bundle cost — drop `Sentry.replayIntegration()` from
 
 ## Conventions
 
+- **Resume PDF:** served from `public/docs/Favour_Akpasi_resume.pdf` (lowercase
+  `resume`) and linked from both copies in `components/layout/header.tsx`. When
+  replacing it, keep that exact filename — macOS treats `Resume`/`resume` as the
+  same file, but Vercel serves a 404 on a casing mismatch. A header test fails
+  if the link and the file's casing differ.
+
 - **Path alias:** `@/*` maps to the repo root (e.g. `@/components`,
   `@/lib/utils`).
 - **UI components** in `components/ui/` are shadcn/ui (new-york style, `neutral`
